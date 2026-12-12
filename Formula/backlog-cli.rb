@@ -1,8 +1,8 @@
 class BacklogCli < Formula
   desc "Command-line client for Backlog"
   homepage "https://github.com/takuji/backlog-cli-go"
-  url "https://github.com/takuji/backlog-cli-go/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "561d1b6545b22a22767ceb95dfcaa9910d7f355ee76cd8a2c0efeb35f3a9bbcc"
+  url "https://github.com/takuji/backlog-cli-go/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "6de237fd3f3746ee5f04a8989802e8b46ce1ced95de239990036632d0f9a5987"
   license "MIT"
 
   depends_on "go" => :build
